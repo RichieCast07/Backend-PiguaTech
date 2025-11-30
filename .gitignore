@@ -1,0 +1,6 @@
+env
+__pycache__/
+__pycache.py__
+*.py[cod]
+*$py.class
+mqtt_test_publisher.py
